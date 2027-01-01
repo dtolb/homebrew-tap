@@ -1,7 +1,7 @@
 cask "dropper" do
   arch arm: "arm64", intel: "x64"
-  version "2.3.0"
-  sha256 arm: "be5e71da33277484f80b1cb00ae6a3c2be8357cd2df2710e737b5662125d2184", intel: "b2c55612b7cbd13903615ff47d2c66ea966af8da2098be75bab05e0d0712fbc6"
+  version "2.4.0"
+  sha256 arm: "3998c002f9c8636739e214889992ef9ed2af53abe38e752873a993ab2b75f3fe", intel: "cf99a1ced9e14e757df3df3d65566904f27e5a6470eaaab5da59253ee6bf3b76"
   url "https://dropp.sh/cli/v#{version}/dropper-darwin-#{arch}.tar.gz"
   name "Dropper CLI"
   desc "Drop a static page, get a URL — CLI for dropp.sh"
